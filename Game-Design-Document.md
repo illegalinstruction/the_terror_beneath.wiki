@@ -67,5 +67,5 @@
 
 ## Risks And Hurdles
 * As all three workers on the project are actively involved in the coming academic year, availability may be impacted by coursework, instructional duties, etc.
-* At pleasant, the project has only one artist and one developer, negatively affecting the rate at which art is created.  (This may be mitigated slightly by the use of LGPL, MIT, or CC0 assets.)
+* At present, the project has only one artist and one developer, negatively affecting the rate at which art is created.  (This may be mitigated slightly by the use of LGPL, MIT, or CC0 assets.)
  
