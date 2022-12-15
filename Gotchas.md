@@ -1,0 +1,2 @@
+1. The way the main menu 'knows' what scene to load next is awfully brittle and relies on string matching to avoid hardcoding.  This needs fixing, especially if this might ever be translated to something not-English.
+2. Alpha-blending won't work in submerged objects (it's an engine limitation); used alpha scissor instead.
